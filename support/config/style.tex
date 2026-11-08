@@ -1,0 +1,18 @@
+% 样式集中配置，日常写作无需修改。
+\xdusetup{
+  style = {
+    language = zh,
+    cjk-font = win,
+    latin-font = tac,
+    math-font = cm,
+    bib-backend = biblatex,
+    % 有图表后可删去“索引”；需要符号等对照表时删去“对照表”。
+    % 无需附录时在列表中加入“附录”。
+    remove-page = {索引,对照表}
+  }
+}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\graphicspath{{figures/}}
+% 前置材料与正文会重新编号，使用独立链接锚点避免重复页码链接。
+\hypersetup{hypertexnames=false}

@@ -1,0 +1,15 @@
+% !TeX program = xelatex
+% !TeX root = thesis.tex
+% 论文总入口：新增或删减章节时修改下面的列表。
+% 显式指定本项目模板，避免 TeX Live 内同名旧版优先加载。
+\documentclass{support/template/xdupgthesis}
+\input{support/config/style.tex}
+\input{info.tex}
+\begin{document}
+% 封面、摘要、目录和文末材料由模板生成，勿重复添加。
+\input{01-introduction.tex}
+\input{02-background.tex}
+\input{03-method.tex}
+\input{04-experiments.tex}
+\input{05-conclusion.tex}
+\end{document}
